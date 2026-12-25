@@ -1,14 +1,18 @@
-# Human Hands — For Springfield, MO Employers
+# Human Hands — Springfield business tasks
 
-Posting a genuine paying job in the Springfield metro? The first company (LLC) to post one gets $50 of task work FREE — tasks only, Springfield metro.
+Need a pickup, a storefront check or turnover photos for a rental? Post a task for an independent worker in the Springfield, Missouri metro.
 
-- Workers set their own price and keep 100% of it, plus 100% of tips
-- Posters pay their price + 15% — that's the whole cost
-- 12 founding workers signed up. First paid job completed end to end
-- Signing up is one simple tap — Sign in with Google
+Until claimed, the first business to post a genuine paying task in the Springfield, Missouri metro can receive **up to $100 in task work for $0**, with no fee on the covered job. One claim per business. Licensed work is excluded. [Check the offer terms](https://humanhands.digital/for-businesses.html) and [current status](https://humanhands.digital/board.html).
 
-Post a job: https://jdawgsindustries.com/human-hands/board.html
-Work as a Hand: https://jdawgsindustries.com/human-hands/work.html
+## Standard pricing
+
+The poster sets the job price and pays a **20% platform fee** on top. The worker keeps **100% of the posted price and 100% of tips**.
+
+For a $40 job, the poster pays $48 before any tip. The worker receives $40 plus any tip.
+
+The worker sends photo proof for the poster to review before payment.
+
+[Post a job](https://humanhands.digital/board.html) · [Work as a Hand](https://humanhands.digital/work.html) · [Pricing](https://humanhands.digital/pricing.html)
 
 **No fancy logos. Just quality products.**
 
